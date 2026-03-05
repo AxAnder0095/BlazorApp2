@@ -1,0 +1,70 @@
+﻿.Navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1400px;
+    color: white;
+    padding: 2rem 0;
+/*    border: 1px solid white;*/
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+
+}
+
+    .nav-brand ::deep .nav-logo {
+        font-size: 1.5rem;
+    }
+
+.nav-links {
+    font-size: 1rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+    .nav-links ::deep .nav-link {
+        text-decoration: none;
+        color: #FFFFFFa8;
+        padding: 1rem;
+    }
+
+        .nav-links ::deep .nav-link.active {
+            color: black;
+            background-color: white;
+            border-radius: 1rem;
+            font-weight: bold;
+        }
+
+        .nav-links ::deep .nav-link:not(.active):hover { 
+            color: white;
+        }
+
+
+
+/* .nav-links ::deep .nav-link:not(.active):hover prevents active link being affected by hover  /*/
+
+/*
+Opacity Alpha(hex) Example (white)
+0%      00         #ffffff00
+5%      0D         #ffffff0d
+10%     1A         #ffffff1a
+12.5%   20         #ffffff20
+15%     26         #ffffff26
+20%     33         #ffffff33
+25%     40         #ffffff40
+30%     4D         #ffffff4d
+33%     55         #ffffff55
+40%     66         #ffffff66
+50%     80         #ffffff80
+60%     99         #ffffff99
+66%     A8         #ffffffa8
+70%     B3         #ffffffb3
+75%     BF         #ffffffbf
+80%     CC         #ffffffcc
+85%     D9         #ffffffd9
+90%     E6         #ffffffe6
+95%     F2         #fffffff2
+100%    FF         #ffffffff*/

@@ -1,0 +1,15 @@
+﻿<nav class="Navbar">
+    <div class="nav-brand">
+        <p class="nav-logo">Blazor App</p>
+    </div>
+    <div class="nav-links">
+        <NavLink class="nav-link" href="/" Match="NavLinkMatch.All">Home</NavLink>
+        <NavLink class="nav-link" href="/counter">Counter</NavLink>
+    </div>
+</nav>
+
+
+@* NavLink auto appends .active to the className, so you dont need to make a lambda like you do in react with link active *@
+@code {
+
+}

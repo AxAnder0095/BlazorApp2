@@ -1,0 +1,19 @@
+﻿@page "/counter"
+@rendermode InteractiveServer
+
+<PageTitle>Counter</PageTitle>
+
+<h3>Counter Page</h3>
+<p>Current count: @count</p>
+<button @onclick="AddNumber">Click to add</button>
+<p>hello</p>
+
+
+@code {
+    private int count = 0;
+
+    private void AddNumber()
+    {
+        count += 1;
+    }
+}
